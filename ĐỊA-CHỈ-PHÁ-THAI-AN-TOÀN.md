@@ -5,6 +5,7 @@ Em nên đi siêu âm sớm, để bác sĩ xác định tuổi của thai nhi n
 ![bac_su](http://phongkhamdakhoa3thang2.com/upload/hinhanh/phu-khoa/suc-khoe-sinh-san/pha-thai-ngoai-khoa/phuong-phap-pha-thai-ngoai-tu-cung-an-toan.jpg)
  
 Mà các bác sĩ cũng khuyến cáo thai được 12 tuần không nên phá thai rồi. Khi đó thai đã lớn và người mẹ có nguy cơ gặp những biến chứng cao: băng huyết, nhiễm trùng, rối loạn nội tiết…. Ảnh hưởng lớn đến khả năng sinh sản, thậm chí cả tính mạng.
+
 **XEM THÊM:** ----> [Địa chỉ phá thai](http://phongkhamdakhoa3thang2.com/dia-chi-pha-thai-an-toan-o-tphcm-771.html)
  
 Nếu em cứ nhất định muốn bỏ thai thì trước sau gì em cũng phải đi khám và nhập viện để các bác sĩ cân nhắc trường hợp của em. Và chắc chắn em cần phải có người bảo lãnh nếu như bệnh viện họ nhận bỏ thai cho em. Em không nên phá thai chui ở những phòng khám tư không đủ các trang thiết bị cấp cứu vì thế rất nguy hiểm nếu tai biến xẩy ra em ạ.
